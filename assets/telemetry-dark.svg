@@ -22,9 +22,9 @@
 <text x="350" y="128" font-size="30" fill="#e6edf3" font-weight="700" text-anchor="start">151</text>
 <text x="350" y="152" font-size="10" fill="#8b949e" font-weight="400" text-anchor="start">and counting</text>
 <text x="540" y="92" font-size="11" fill="#8b949e" font-weight="400" text-anchor="start" letter-spacing="2">activity pulse</text>
-<polyline class="draw" points="540,112.9 565,127.3 589,139.1 614,116.7 638,98 663,120.1 688,115 712,102.2 737,124.3 762,149.6 786,149 811,150 835,144.3 860,126.9" fill="none" stroke="#e6edf3" stroke-width="1.5"/>
-<circle class="ping" cx="860" cy="126.9" r="6" fill="none" stroke="#e6edf3" stroke-width="1"/>
-<circle cx="860" cy="126.9" r="2.5" fill="#e6edf3"/>
+<polyline class="draw" points="540,126.9 565,138.6 589,116.5 614,98 638,119.9 663,114.9 688,102.1 712,124 737,149.1 762,148.4 786,149.4 811,143.8 835,126.6 860,150" fill="none" stroke="#e6edf3" stroke-width="1.5"/>
+<circle class="ping" cx="860" cy="150" r="6" fill="none" stroke="#e6edf3" stroke-width="1"/>
+<circle cx="860" cy="150" r="2.5" fill="#e6edf3"/>
 <rect class="grow" x="540" y="178" width="268" height="10" fill="#e6edf3" opacity="1"/>
 <rect class="grow" x="808" y="178" width="11" height="10" fill="#e6edf3" opacity="0.72"/>
 <rect class="grow" x="819" y="178" width="11" height="10" fill="#e6edf3" opacity="0.5"/>
